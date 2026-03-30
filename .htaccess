@@ -1,0 +1,34 @@
+RewriteEngine On
+
+# BEGIN ADMIN_ROUTE
+RedirectMatch 302 ^hung(?:/.*)?$ /
+# (default admin route)
+# END ADMIN_ROUTE
+
+# API v1 routing - route /public/api/v1/* to public/api/v1/index.php
+RewriteCond %{REQUEST_URI} ^/CDKTKT/public/api/v1(?:/(.*))?$ [NC]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^public/api/v1(?:/(.*))?$ public/api/v1/index.php [L,QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^(.*)$ index.php [L,QSA]
+
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+<FilesMatch "\.(env|htaccess|gitignore)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+php_value upload_max_filesize 10M
+php_value post_max_size 10M
+php_value max_execution_time 300
+php_value max_input_time 300
+

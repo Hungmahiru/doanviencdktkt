@@ -1,0 +1,92 @@
+[
+  {
+    "id": "about_1",
+    "question": "Giới thiệu về Đoàn trường",
+    "keywords": ["gioi thieu", "doan truong", "doan thanh nien", "doan", "doan truong la gi", "doan thanh nien la gi"],
+    "response": "Đoàn Thanh niên Trường Cao đẳng Kinh tế Kỹ thuật – Đại học Thái Nguyên là tổ chức chính trị – xã hội dành cho học sinh, sinh viên nhằm rèn luyện đạo đức, trau dồi lý tưởng và tổ chức các phong trào học tập, tình nguyện, văn nghệ – thể thao.\n\nĐoàn trường trực thuộc Thành đoàn Thái Nguyên và Đoàn Đại học Thái Nguyên.\n\nChức năng chính:\n• Tập hợp và đoàn kết sinh viên\n• Tổ chức các phong trào thi đua\n• Hỗ trợ sinh viên học tập – rèn luyện\n• Định hướng lý tưởng sống, đạo đức\n• Phát triển đoàn viên ưu tú giới thiệu cho Đảng"
+  },
+  {
+    "id": "structure_1",
+    "question": "Cơ cấu tổ chức Đoàn trường",
+    "keywords": ["co cau", "to chuc", "ban chap hanh", "bch", "chi doan", "lien chi", "bi thu", "pho bi thu"],
+    "response": "Cơ cấu tổ chức Đoàn trường gồm:\n\n1. Ban Chấp hành Đoàn trường (BCH):\n   • Bí thư\n   • Phó Bí thư\n   • Ủy viên BCH\n\n2. Các Liên chi đoàn / Chi đoàn khoa:\n   • Mỗi khoa có 1 Liên chi\n\n3. Chi đoàn lớp:\n   • Mỗi lớp có 1 chi đoàn\n   • Chức vụ: Bí thư, Phó bí thư, Ủy viên"
+  },
+  {
+    "id": "departments_1",
+    "question": "Danh sách các Khoa",
+    "keywords": ["khoa", "danh sach khoa", "cac khoa", "khoa nao", "khoa cong nghe", "khoa kinh te", "khoa ke toan"],
+    "response": "Danh sách các Khoa của trường:\n\n• Khoa Công nghệ thông tin\n• Khoa Kinh tế\n• Khoa Kế toán\n• Khoa Chăn nuôi – Thú y\n• Khoa Nông nghiệp\n• Khoa Ngoại ngữ – kỹ năng"
+  },
+  {
+    "id": "activities_1",
+    "question": "Hoạt động Đoàn",
+    "keywords": ["hoat dong", "hoat dong doan", "phong trao", "tinh nguyen", "mua he xanh", "hien mau", "van nghe", "the thao"],
+    "response": "Các hoạt động nổi bật của Đoàn trường:\n\n1. Hoạt động tình nguyện:\n   • Mùa hè xanh\n   • Hiến máu nhân đạo\n   • Tình nguyện mùa đông\n   • Tiếp sức mùa thi\n\n2. Hoạt động kỹ năng – học tập:\n   • Hội thảo kỹ năng\n   • Tập huấn cán bộ Đoàn\n   • Cuộc thi học thuật\n\n3. Hoạt động văn hóa – thể thao:\n   • Hội diễn văn nghệ\n   • Giải bóng đá sinh viên\n   • Giải cầu lông – bóng chuyền\n\n4. Hoạt động phong trào:\n   • Ngày hội thanh niên\n   • Ngày đoàn viên 26/3\n   • Cuộc vận động \"Sinh viên 5 tốt\""
+  },
+  {
+    "id": "fee_1",
+    "question": "Đoàn phí",
+    "keywords": ["doan phi", "phi doan", "nop phi", "muc phi", "gia phi", "bao nhieu tien", "phi bao nhieu"],
+    "response": "Thông tin về Đoàn phí:\n\n• Đoàn phí nộp theo năm học\n• Mức thu phổ biến: 12.000 – 24.000đ/năm (tùy quy định từng thời điểm)\n• Nộp tại: Bí thư chi đoàn hoặc Văn phòng Đoàn trường"
+  },
+  {
+    "id": "score_1",
+    "question": "Chấm điểm rèn luyện đoàn viên",
+    "keywords": ["diem ren luyen", "cham diem", "diem doan vien", "xep loai", "diem", "ren luyen", "diem ren luyen nhu the nao"],
+    "response": "Điểm rèn luyện đoàn viên gồm 3 nhóm:\n\n1. Ý thức chấp hành (0–30 điểm):\n   • Đi học đầy đủ\n   • Không vi phạm nội quy\n   • Tham gia sinh hoạt chi đoàn\n\n2. Tham gia hoạt động đoàn – phong trào (0–40 điểm):\n   • Tình nguyện\n   • Văn nghệ – thể thao\n   • Các cuộc thi\n\n3. Rèn luyện đạo đức – kỹ năng (0–30 điểm):\n   • Tinh thần giúp đỡ bạn bè\n   • Tu dưỡng đạo đức\n   • Kỹ năng sống\n\nXếp loại:\n• Xuất sắc: ≥ 90 điểm\n• Tốt: 80–89 điểm\n• Khá: 65–79 điểm\n• Trung bình: 50–64 điểm\n• Yếu: < 50 điểm"
+  },
+  {
+    "id": "reward_1",
+    "question": "Khen thưởng – kỷ luật",
+    "keywords": ["khen thuong", "ky luat", "doan vien uu tu", "giay khen", "nhan xet", "khiển trach", "canh cao"],
+    "response": "Khen thưởng – Kỷ luật:\n\nKhen thưởng:\n• Đoàn viên ưu tú\n• Giấy khen của Đoàn trường\n• Khen thưởng hoạt động phong trào\n• Hỗ trợ giới thiệu học lớp cảm tình Đảng\n\nKỷ luật:\n• Nhắc nhở\n• Khiển trách\n• Cảnh cáo\n• Xem xét hạ bậc rèn luyện"
+  },
+  {
+    "id": "faq_1",
+    "question": "Làm lại thẻ đoàn ở đâu",
+    "keywords": ["lam lai the", "the doan", "the doan vien", "mat the", "cap lai the", "the o dau"],
+    "response": "Để làm lại thẻ đoàn, bạn liên hệ:\n• Văn phòng Đoàn trường\n• Bí thư liên chi đoàn\n\nThẻ đoàn viên được cấp lại khi bị mất hoặc hư hỏng."
+  },
+  {
+    "id": "faq_2",
+    "question": "Sinh viên mới có cần chuyển sinh hoạt đoàn không",
+    "keywords": ["chuyen sinh hoat", "sinh vien moi", "nhan hoc", "chuyen doan", "thu tuc chuyen"],
+    "response": "Có, sinh viên mới cần làm thủ tục chuyển sinh hoạt đoàn từ trường THPT về trường Cao đẳng. Bạn liên hệ Văn phòng Đoàn trường hoặc Bí thư liên chi để được hướng dẫn chi tiết."
+  },
+  {
+    "id": "faq_3",
+    "question": "Tham gia hoạt động có được cộng điểm rèn luyện không",
+    "keywords": ["cong diem", "tham gia hoat dong", "diem ren luyen", "duoc diem", "tinh diem"],
+    "response": "Có, tham gia hoạt động sẽ được cộng điểm rèn luyện. Tùy theo từng hoạt động, thường cộng từ 5–20 điểm vào nhóm \"Tham gia hoạt động đoàn – phong trào\"."
+  },
+  {
+    "id": "faq_4",
+    "question": "Không tham gia đoàn có sao không",
+    "keywords": ["khong tham gia", "khong sinh hoat", "co sao khong", "bat buoc", "co phai tham gia"],
+    "response": "Đoàn viên được khuyến khích sinh hoạt đầy đủ. Không tham gia sinh hoạt đoàn sẽ ảnh hưởng đến điểm rèn luyện và kết quả xếp loại đoàn viên, đặc biệt là nhóm điểm \"Ý thức chấp hành\" và \"Tham gia hoạt động đoàn – phong trào\"."
+  },
+  {
+    "id": "contact_1",
+    "question": "Liên hệ Đoàn trường",
+    "keywords": ["lien he", "dia chi", "email", "dien thoai", "so dien thoai", "sdt", "van phong", "contact"],
+    "response": "Thông tin liên hệ:\n\n📧 Email: phuonghung28205@gmail.com\n📞 Điện thoại: 0365765188\n\nBạn có thể liên hệ Văn phòng Đoàn trường để được hỗ trợ."
+  },
+  {
+    "id": "short_1",
+    "question": "BCH là gì",
+    "keywords": ["bch", "ban chap hanh", "bch la gi"],
+    "response": "BCH là viết tắt của Ban Chấp hành Đoàn trường, gồm Bí thư, Phó Bí thư và các Ủy viên BCH."
+  },
+  {
+    "id": "short_2",
+    "question": "Đoàn phí bao nhiêu",
+    "keywords": ["phi bao nhieu", "gia", "tien", "doan phi bao nhieu"],
+    "response": "Đoàn phí: 12.000 – 24.000đ/năm (tùy quy định từng thời điểm). Nộp tại Bí thư chi đoàn hoặc Văn phòng Đoàn trường."
+  },
+  {
+    "id": "short_3",
+    "question": "Điểm rèn luyện",
+    "keywords": ["diem", "diem ren luyen", "cham diem", "xep loai"],
+    "response": "Điểm rèn luyện gồm 3 nhóm: Ý thức chấp hành (0-30), Hoạt động đoàn (0-40), Đạo đức-kỹ năng (0-30). Xếp loại: Xuất sắc ≥90, Tốt 80-89, Khá 65-79, Trung bình 50-64, Yếu <50."
+  }
+]

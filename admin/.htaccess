@@ -1,0 +1,20 @@
+RewriteEngine On
+RewriteBase /CDKTKT/admin/
+
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+RewriteCond %{QUERY_STRING} (^|&)hash=
+RewriteRule ^ - [L]
+
+RewriteRule ^([a-z0-9]+)/?$ index.php?hash=$1 [L,QSA]
+RewriteRule ^([a-z0-9]+)/dashboard$ dashboard.php?hash=$1 [L,QSA]
+RewriteRule ^([a-z0-9]+)/dashboard\.php$ dashboard.php?hash=$1 [L,QSA]
+RewriteRule ^([a-z0-9]+)/(.+)$ dashboard.php?hash=$1&page=$2 [L,QSA]
+
+# Default admin routes (no hash)
+RewriteRule ^$ index.php [L,QSA]
+RewriteRule ^index\.php$ index.php [L,QSA]
+RewriteRule ^dashboard$ dashboard.php [L,QSA]
+RewriteRule ^dashboard\.php$ dashboard.php [L,QSA]

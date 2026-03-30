@@ -1,0 +1,16 @@
+.env
+vendor/
+composer.lock
+storage/logs/*.log
+storage/cache/*
+storage/sessions/*
+public/uploads/*
+!public/uploads/.gitkeep
+admin/uploads/excel_temp/*
+!admin/uploads/excel_temp/.gitkeep
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
